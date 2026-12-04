@@ -12,6 +12,13 @@
             "surname": "M",
             "balance": 1500 
 
+        },
+        {
+            "id": 3,
+            "name": "Vanya",
+            "surname": "V",
+            "balance": 1500 
+
         }
     ]
 }
